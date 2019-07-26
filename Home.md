@@ -5,4 +5,5 @@ Implementasi ITIL pada GO UM
 * informasi penjual pun lengkap dengan alamat serta informasi mengenai product yang dijual.
 * Jika pengguna ingin membeli sesuatu di aplikasi ini,maka langsung terhubung secara langsung ke penjual via Whatsapp
 * Daftar pembelian lengkap mulai dari,proses,tolak,dan selesai
+* Pada aplikasi ini memiliki keseimbangan navigasi yang baik 
 
